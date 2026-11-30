@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>staplegrain</title>
+  <meta name="description" content="Photographs and writing by Dan.">
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --ink: #1c1b19;
+      --muted: #6f6a62;
+      --line: #d9d4ca;
+      --accent: #8a5a2b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161513;
+        --ink: #ece8e1;
+        --muted: #9a948a;
+        --line: #33302b;
+        --accent: #d2a170;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 8vh 7vw 5vh;
+    }
+    main { flex: 1; max-width: 46rem; }
+    h1 {
+      font-weight: 400;
+      font-size: clamp(3rem, 11vw, 7.5rem);
+      letter-spacing: -0.03em;
+      line-height: 0.95;
+    }
+    .tagline {
+      margin-top: 1.5rem;
+      font-size: clamp(1.1rem, 2.4vw, 1.4rem);
+      color: var(--muted);
+      font-style: italic;
+    }
+    nav {
+      margin-top: 4rem;
+      border-top: 1px solid var(--line);
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 1.1rem 0;
+      border-bottom: 1px solid var(--line);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.05rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    a.row:hover .name, a.row:focus-visible .name { color: var(--accent); }
+    a.row:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .note { color: var(--muted); font-size: 0.9rem; }
+    .row.soon { color: var(--muted); }
+    footer {
+      margin-top: 4rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>staplegrain</h1>
+    <p class="tagline">Photographs and writing by Dan.</p>
+
+    <nav aria-label="Sections">
+      <a class="row" href="https://blog.staplegrain.com">
+        <span class="name">Blog</span>
+        <span class="note">blog.staplegrain.com &rarr;</span>
+      </a>
+      <div class="row soon">
+        <span class="name">Portfolio</span>
+        <span class="note">coming soon</span>
+      </div>
+    </nav>
+  </main>
+
+  <footer>&copy; 2026 staplegrain</footer>
+</body>
+</html>
